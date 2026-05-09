@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TradingView Signals — Crystal Trade Setup</title>
+  <link rel="stylesheet" href="shared.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="index.html" class="logo">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><polygon points="16,2 28,10 28,22 16,30 4,22 4,10" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.4"/><polygon points="16,6 24,11 24,21 16,26 8,21 8,11" fill="none" stroke="#00ff88" stroke-width="1.2" opacity="0.6"/><polygon points="16,10 21,13 21,19 16,22 11,19 11,13" fill="#00ff8822" stroke="#00ff88" stroke-width="1.5"/><circle cx="16" cy="16" r="2.5" fill="#00ff88" opacity="0.9"/></svg>
+    <span>Crystal</span> Trade Setup
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="features.html">Features</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Get Strategy</a>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="grid-overlay"></div>
+  <div class="page-hero-icon">📡</div>
+  <div class="page-hero-content">
+    <a href="index.html" class="back-btn anim-1">← Back to Home</a>
+    <div class="page-badge anim-1">Service</div>
+    <h1 class="anim-2">TradingView <span class="accent">Signal Systems</span></h1>
+    <p class="anim-3">Accurate real-time buy/sell signal systems with multi-condition confirmation, webhook delivery, Telegram notifications and mobile alerts — built for precision trading.</p>
+    <div class="tags anim-3">
+      <span class="tag">Real-Time Signals</span><span class="tag">Telegram Alerts</span>
+      <span class="tag">Webhook Delivery</span><span class="tag">Multi-Condition</span>
+      <span class="tag">Mobile Alerts</span><span class="tag">Buy/Sell Logic</span>
+    </div>
+  </div>
+</div>
+
+<div class="page-section">
+  <div class="stats-row reveal">
+    <div class="stat-box"><div class="num">95%</div><div class="lbl">Signal Accuracy</div></div>
+    <div class="stat-box"><div class="num">&lt;1s</div><div class="lbl">Alert Delivery</div></div>
+    <div class="stat-box"><div class="num">24/7</div><div class="lbl">System Uptime</div></div>
+    <div class="stat-box"><div class="num">5+</div><div class="lbl">Delivery Channels</div></div>
+  </div>
+</div>
+
+<div class="page-section alt">
+  <div class="section-header reveal">
+    <div class="section-label">Signal Types</div>
+    <h2 class="section-title">What Kind of Signals I Build</h2>
+    <p class="section-sub">Every signal system is built with multi-layer confirmation to filter out noise and deliver only high-probability setups.</p>
+  </div>
+  <div class="content-grid three">
+    <div class="detail-card reveal">
+      <div class="card-icon">🟢</div>
+      <h3>Buy / Long Signals</h3>
+      <p>Precise long entry signals based on trend confirmation, momentum, volume and support level confluence.</p>
+    </div>
+    <div class="detail-card reveal">
+      <div class="card-icon">🔴</div>
+      <h3>Sell / Short Signals</h3>
+      <p>Short entry signals triggered by bearish momentum, resistance rejection and multi-timeframe trend alignment.</p>
+    </div>
+    <div class="detail-card reveal">
+      <div class="card-icon">🚪</div>
+      <h3>Exit Signals</h3>
+      <p>Smart exit signals based on target achievement, momentum loss or reversal patterns — not just fixed SL/TP.</p>
+    </div>
+    <div class="detail-card reveal">
+      <div class="card-icon">⚠️</div>
+      <h3>Reversal Alerts</h3>
+      <p>Early warning signals when a trend is losing strength, giving you time to prepare before the actual reversal.</p>
+    </div>
+    <div class="detail-card reveal">
+      <div class="card-icon">📊</div>
+      <h3>Breakout Signals</h3>
+      <p>Volume-confirmed breakout detection above key resistance or below support with false breakout filters.</p>
+    </div>
+    <div class="detail-card reveal">
+      <div class="card-icon">🔁</div>
+      <h3>Re-entry Signals</h3>
+      <p>Pullback re-entry signals after the initial move — catching the continuation at better risk/reward levels.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-section">
+  <div class="section-header reveal">
+    <div class="section-label">Delivery System</div>
+    <h2 class="section-title">How Signals Reach You</h2>
+  </div>
+  <div class="content-grid">
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <div><h4>Signal Generated on TradingView</h4><p>The Pine Script strategy detects your entry conditions and fires an alert with full trade details — symbol, direction, price, SL and TP.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <div><h4>Webhook Fires Instantly</h4><p>TradingView sends a webhook POST request within milliseconds to your configured endpoint — broker API, Telegram bot or automation platform.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <div><h4>Telegram / Mobile Notification</h4><p>You receive a formatted Telegram message with all trade details. Mobile push notifications fire simultaneously so you never miss a signal.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">4</div>
+        <div><h4>Auto-Execute or Manual Trade</h4><p>Depending on your setup, the signal either auto-executes via broker API or you manually confirm the trade from the notification.</p></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="screenshots-grid" style="grid-template-columns:1fr;">
+        <div class="screenshot-card">
+          <div class="screenshot-mock">
+            <div class="mock-dot"></div>
+            <div style="background:#0d2a1a;border:1px solid #00ff8830;border-radius:8px;padding:14px;font-size:0.78rem;line-height:1.8;">
+              <div style="color:#00ff88;font-weight:700;">🟢 BUY SIGNAL — NIFTY</div>
+              <div style="color:#7a9e8e;">Symbol: NIFTY50</div>
+              <div style="color:#7a9e8e;">Entry: 22,450</div>
+              <div style="color:#00ff88;">Target: 22,600 (+150)</div>
+              <div style="color:#ff4d6d;">SL: 22,350 (-100)</div>
+              <div style="color:#7a9e8e;">Time: 09:32 IST</div>
+              <div style="color:#7a9e8e;margin-top:6px;font-size:0.7rem;">Confidence: HIGH ✅</div>
+            </div>
+          </div>
+          <div class="caption"><h4>Telegram Signal Format</h4><p>Clean, structured signal messages with all trade details delivered instantly</p></div>
+        </div>
+        <div class="screenshot-card" style="margin-top:16px;">
+          <div class="screenshot-mock">
+            <div class="mock-chart">
+              <span style="height:35%"></span><span style="height:55%"></span><span style="height:45%"></span>
+              <span style="height:75%"></span><span style="height:60%"></span><span style="height:95%"></span>
+              <span style="height:80%"></span><span style="height:88%"></span>
+            </div>
+            <div class="mock-line"></div>
+            <div style="color:#00ff88;font-size:0.7rem;margin-top:8px;">▲ 3 Buy Signals — All in Profit</div>
+          </div>
+          <div class="caption"><h4>Signal Performance Chart</h4><p>Track record of signals with entry, exit and profit visualization</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page-section alt">
+  <div class="section-header reveal">
+    <div class="section-label">Included</div>
+    <h2 class="section-title">Everything in the Package</h2>
+  </div>
+  <div class="feature-list">
+    <div class="feature-row reveal"><div class="fi">📡</div><div><h4>Multi-Condition Signal Logic</h4><p>Signals fire only when 3–5 conditions align simultaneously — trend, momentum, volume, structure and timing — reducing false signals by 80%.</p></div></div>
+    <div class="feature-row reveal"><div class="fi">🤖</div><div><h4>Telegram Bot Integration</h4><p>Automated Telegram bot sends formatted signal messages to your personal chat or group channel the moment a signal fires.</p></div></div>
+    <div class="feature-row reveal"><div class="fi">🔗</div><div><h4>Webhook Configuration</h4><p>Complete webhook setup with JSON payload formatting for broker API integration or automation platforms like Make or Zapier.</p></div></div>
+    <div class="feature-row reveal"><div class="fi">📱</div><div><h4>Mobile Push Alerts</h4><p>TradingView mobile app alerts configured so you receive push notifications on your phone even when the app is in background.</p></div></div>
+    <div class="feature-row reveal"><div class="fi">📊</div><div><h4>Signal Dashboard</h4><p>On-chart signal dashboard showing current signal status, last signal details and running P&L for the session.</p></div></div>
+  </div>
+</div>
+
+<div class="contact-mini">
+  <h2>Get Your <span style="color:var(--green)">Signal System</span> Built</h2>
+  <p>Tell me your market, timeframe and strategy — I'll build a precision signal system for you.</p>
+  <div class="contact-btns">
+    <a href="https://t.me/yourusername" target="_blank" class="btn-primary">Message on Telegram</a>
+    <a href="https://wa.me/919999999999" target="_blank" class="btn-outline">WhatsApp Me</a>
+  </div>
+</div>
+
+<footer><p>© 2026 <span>Crystal Trade Setup</span>. All rights reserved. <a href="index.html" style="color:var(--green);text-decoration:none;">← Home</a></p></footer>
+<script src="nav.js"></script>
+</body>
+</html>

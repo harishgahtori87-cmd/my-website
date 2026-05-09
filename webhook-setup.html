@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Webhook Setup — Crystal Trade Setup</title>
+  <link rel="stylesheet" href="shared.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="index.html" class="logo">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><polygon points="16,2 28,10 28,22 16,30 4,22 4,10" fill="none" stroke="#00ff88" stroke-width="1.5" opacity="0.4"/><polygon points="16,6 24,11 24,21 16,26 8,21 8,11" fill="none" stroke="#00ff88" stroke-width="1.2" opacity="0.6"/><polygon points="16,10 21,13 21,19 16,22 11,19 11,13" fill="#00ff8822" stroke="#00ff88" stroke-width="1.5"/><circle cx="16" cy="16" r="2.5" fill="#00ff88" opacity="0.9"/></svg>
+    <span>Crystal</span> Trade Setup
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="features.html">Features</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Get Strategy</a>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="grid-overlay"></div>
+  <div class="page-hero-icon">🔗</div>
+  <div class="page-hero-content">
+    <a href="index.html" class="back-btn anim-1">← Back to Home</a>
+    <div class="page-badge anim-1">Service</div>
+    <h1 class="anim-2">Webhook <span class="accent">Setup & Integration</span></h1>
+    <p class="anim-3">Complete TradingView webhook pipeline — from alert configuration to broker API connection. Signals fire, webhooks deliver, orders execute. All within milliseconds.</p>
+    <div class="tags anim-3">
+      <span class="tag">TradingView Webhook</span><span class="tag">Broker API</span>
+      <span class="tag">Instant Execution</span><span class="tag">JSON Payload</span>
+      <span class="tag">Telegram Bot</span><span class="tag">Make / Zapier</span>
+    </div>
+  </div>
+</div>
+
+<div class="page-section">
+  <div class="stats-row reveal">
+    <div class="stat-box"><div class="num">&lt;500ms</div><div class="lbl">Signal to Order</div></div>
+    <div class="stat-box"><div class="num">99.9%</div><div class="lbl">Delivery Rate</div></div>
+    <div class="stat-box"><div class="num">10+</div><div class="lbl">Platforms Supported</div></div>
+    <div class="stat-box"><div class="num">24/7</div><div class="lbl">Active Pipeline</div></div>
+  </div>
+</div>
+
+<div class="page-section alt">
+  <div class="section-header reveal">
+    <div class="section-label">How It Works</div>
+    <h2 class="section-title">The Webhook Pipeline</h2>
+  </div>
+  <div class="steps">
+    <div class="step reveal">
+      <div class="step-num">1</div>
+      <div><h4>TradingView Alert Fires</h4><p>Your Pine Script strategy detects the entry condition and triggers a TradingView alert with a custom JSON message body containing symbol, action, price, quantity, SL and TP.</p></div>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">2</div>
+      <div><h4>Webhook POST Request Sent</h4><p>TradingView sends an HTTP POST request to your webhook URL within milliseconds. The payload is a structured JSON object with all trade parameters.</p></div>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">3</div>
+      <div><h4>Server Receives & Parses</h4><p>A lightweight server (hosted on cloud or VPS) receives the webhook, validates the payload, authenticates the request and extracts order parameters.</p></div>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">4</div>
+      <div><h4>Broker API Order Placed</h4><p>The server calls your broker's REST API with the parsed order details. The order is placed as market, limit or SL order depending on configuration.</p></div>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">5</div>
+      <div><h4>Confirmation Sent</h4><p>Order confirmation is sent back via Telegram message with order ID, fill price and status — so you always know what happened.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="page-section">
+  <div class="section-header reveal">
+    <div class="section-label">Technical Details</div>
+    <h2 class="section-title">What's Included in Setup</h2>
+  </div>
+  <div class="content-grid">
+    <div class="feature-list">
+      <div class="feature-row reveal"><div class="fi">📝</div><div><h4>Alert Message Configuration</h4><p>I write the exact JSON payload format for your TradingView alerts — structured to match your broker's API requirements perfectly.</p></div></div>
+      <div class="feature-row reveal"><div class="fi">🖥️</div><div><h4>Webhook Server Setup</h4><p>Lightweight Python/Node.js server deployed on cloud (AWS/GCP/VPS) to receive and process webhook calls 24/7.</p></div></div>
+      <div class="feature-row reveal"><div class="fi">🔐</div><div><h4>Security & Authentication</h4><p>Webhook endpoint secured with secret token validation to prevent unauthorized order placement.</p></div></div>
+      <div class="feature-row reveal"><div class="fi">🤖</div><div><h4>Telegram Confirmation Bot</h4><p>Every order action sends a Telegram message — placed, filled, rejected or error — so you have full visibility.</p></div></div>
+    </div>
+    <div class="reveal">
+      <div class="screenshot-card">
+        <div class="screenshot-mock" style="background:#0a1a10;">
+          <div style="color:#00ff88;font-size:0.7rem;font-family:monospace;line-height:1.9;opacity:0.9;">
+            <span style="color:#7a9e8e;">// TradingView Alert Message</span><br>
+            {<br>
+            &nbsp;&nbsp;"action": "BUY",<br>
+            &nbsp;&nbsp;"symbol": "NIFTY",<br>
+            &nbsp;&nbsp;"price": {{close}},<br>
+            &nbsp;&nbsp;"qty": 50,<br>
+            &nbsp;&nbsp;"sl": {{low}},<br>
+            &nbsp;&nbsp;"tp": 22600,<br>
+            &nbsp;&nbsp;"token": "your_secret"<br>
+            }
+          </div>
+        </div>
+        <div class="caption"><h4>Webhook JSON Payload</h4><p>Structured alert message with dynamic TradingView variables for real-time values</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page-section alt">
+  <div class="section-header reveal">
+    <div class="section-label">Integrations</div>
+    <h2 class="section-title">Platforms I Connect</h2>
+  </div>
+  <div class="content-grid three">
+    <div class="detail-card reveal"><div class="card-icon">📊</div><h3>TradingView → Broker</h3><p>Direct signal-to-order pipeline. Alert fires, webhook delivers, broker executes — fully automated end-to-end.</p></div>
+    <div class="detail-card reveal"><div class="card-icon">🤖</div><h3>TradingView → Telegram</h3><p>Signal alerts delivered as formatted Telegram messages to your personal chat or group channel instantly.</p></div>
+    <div class="detail-card reveal"><div class="card-icon">⚡</div><h3>TradingView → Make/Zapier</h3><p>Connect TradingView signals to any app via Make (Integromat) or Zapier automation workflows.</p></div>
+    <div class="detail-card reveal"><div class="card-icon">🌐</div><h3>TradingView → Crypto Exchange</h3><p>Binance, Bybit, OKX and other exchange API connections for automated crypto trading.</p></div>
+    <div class="detail-card reveal"><div class="card-icon">📧</div><h3>Multi-Channel Delivery</h3><p>Single signal delivered to multiple destinations simultaneously — broker + Telegram + email at once.</p></div>
+    <div class="detail-card reveal"><div class="card-icon">🔧</div><h3>Custom Integration</h3><p>Any platform with a REST API or webhook receiver can be connected. Share your requirements and I'll build it.</p></div>
+  </div>
+</div>
+
+<div class="contact-mini">
+  <h2>Set Up Your <span style="color:var(--green)">Webhook Pipeline</span></h2>
+  <p>Get your TradingView signals connected to your broker for instant automated execution.</p>
+  <div class="contact-btns">
+    <a href="https://t.me/yourusername" target="_blank" class="btn-primary">Message on Telegram</a>
+    <a href="https://wa.me/919999999999" target="_blank" class="btn-outline">WhatsApp Me</a>
+  </div>
+</div>
+
+<footer><p>© 2026 <span>Crystal Trade Setup</span>. All rights reserved. <a href="index.html" style="color:var(--green);text-decoration:none;">← Home</a></p></footer>
+<script src="nav.js"></script>
+</body>
+</html>
